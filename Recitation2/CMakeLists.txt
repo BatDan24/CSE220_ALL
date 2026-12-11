@@ -9,3 +9,6 @@ target_compile_options(square PUBLIC -Wall -Wextra)
 
 add_executable(debug2 debug2.c)
 target_compile_options(debug2 PUBLIC -Wall -Wextra -g)
+
+add_executable(count_chars count_chars.c)
+target_compile_options(count_chars PUBLIC -Wall -Wextra -g)

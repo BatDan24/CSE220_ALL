@@ -3,5 +3,7 @@ square
 cube
 hello
 debug2
+count_chars
+count_chars_ndebug
 *.i
 *.s
