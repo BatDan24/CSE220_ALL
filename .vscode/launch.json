@@ -4,10 +4,22 @@
         {
             "type": "cppdbg",
             "request": "launch",
-            "name": "Run HW0",
-            "program": "${workspaceRoot}/build/HW0/hw0",
-            "cwd": "${workspaceFolder}",
-            "preLaunchTask": "CMake: build"
+            "name": "Debug active C file",
+            "program": "${fileDirname}/${fileBasenameNoExtension}",
+            "cwd": "${fileDirname}",
+            "MIMode": "gdb",
+            "externalConsole": false,
+            "preLaunchTask": "gcc: build active file"
         },
+        {
+            "type": "cppdbg",
+            "request": "launch",
+            "name": "Debug CMake target",
+            "program": "${command:cmake.launchTargetPath}",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "externalConsole": false,
+            "preLaunchTask": "CMake: build"
+        }
     ]
 }
