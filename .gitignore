@@ -58,7 +58,6 @@ vgcore.*
 tests/actual_outputs
 *.zip
 .cache
-.vscode/settings.json
 .vscode/c_cpp_properties.json
 tests/expected_outputs
 *.log

@@ -1,0 +1,12 @@
+{
+    // One CMake project per folder. CMake Tools makes the folder of the file you have open
+    // the active project, so F7 and "Debug CMake target" only build that folder, into its own build/.
+    // Add new homework and recitation folders here.
+    "cmake.sourceDirectory": [
+        "${workspaceFolder}/BOARD_GAME_HW",
+        "${workspaceFolder}/Recitation2"
+    ],
+    "cmake.buildDirectory": "${sourceDirectory}/build",
+    "cmake.autoSelectActiveFolder": true,
+    "cmake.configureOnOpen": true
+}
