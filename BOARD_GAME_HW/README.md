@@ -280,11 +280,13 @@ Hint: Think about how you want the output board to evolve. You want to replace a
 2. **Run Game:** `./build/hw1_game <rows> <columns> <board>`, for example `./build/hw1_game 5 6 xxx-o---x--x-oo--x-oo-x---x--x`. `make run` runs this example; use `make run ARGS="..."` for your own board.
 3. **Run Solver:** `./build/hw1_solver` runs `src/hw1_solver.c`, which you are welcome to edit as you please.
 4. **Run Generator:** `./build/hw1_generator` runs `src/hw1_generator.c`, which you are welcome to edit as you please.
-5. **Clean:** `make clean`
+5. **Run Sample Tests:** `make test` runs `./build/run_all_tests`. To run one suite or test, use a filter, for example: `./build/run_all_tests --gtest_filter='solver_tests.*'`. Run tests from the project directory.
+6. **Clean:** `make clean`
 
 ## **Testing & Grading Notes**
 
-* No tests are provided with the starter code. Test your work yourself by running the game and by calling `solve` and `generate_medium` from `src/hw1_solver.c` and `src/hw1_generator.c`.
+* A small set of sample tests is in the `tests` directory, covering all three parts: `initialize_board_tests` and `game_tests` (Part 1), `solver_tests` (Part 2) and `generate_medium_tests` (Part 3). They use small, easy boards. CodeGrade runs more and harder tests, so passing every sample test does not guarantee full credit. Add your own boards to `src/hw1_solver.c` and `src/hw1_generator.c` too.
+* The game tests run `./build/hw1_game` with the arguments in `tests/game/<test>.args` and the input in `tests/game/<test>.in`, then compare its output with `tests/game/<test>.out`. Your output is saved in `tests/output/` so you can compare the two with `diff`.
 * It is useful and good practice to create helper functions as you are working on the assignment. `src/hw1.c` and `src/hw1_game.c` will be copied from your GitHub repository for grading. Make sure all of your code for the entire assignment is contained in these two files, and do not modify `include/hw1.h`.
 * Remember to regularly use git to commit and push your work to GitHub. This action will simultaneously submit your work to CodeGrade, where you can see the outcome of additional testing and see your current score on the assignment.
 * Your code will be checked both for computational correctness and for correct use of memory via [ASAN](https://github.com/google/sanitizers/wiki/AddressSanitizer). `./build/hw1_game_asan` is the game built with ASAN, so you can check it yourself. Credit will be awarded for a successful ASAN test only when most of the computational tests pass.
