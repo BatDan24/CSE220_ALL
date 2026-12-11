@@ -1,0 +1,14 @@
+x - o - - 
+o - x - - 
+- x - o - 
+- o - x - 
+Choose a piece (x or o) or q to quit: Choose a row (0-3): Choose a column (0-4): x - o x - 
+o - x - - 
+- x - o - 
+- o - x - 
+Choose a piece (x or o) or q to quit: Choose a row (0-3): Choose a column (0-4): Invalid choice. That space is already occupied.
+x - o x - 
+o - x - - 
+- x - o - 
+- o - x - 
+Choose a piece (x or o) or q to quit: 

@@ -1,0 +1,17 @@
+- - x x x 
+o o - o x 
+o o o - - 
+o - o o x 
+x o o x - 
+Choose a piece (x or o) or q to quit: Invalid choice. Choose a piece (x or o) or q to quit: Invalid choice. Choose a piece (x or o) or q to quit: Choose a row (0-4): Invalid choice. Choose a row (0-4): Invalid choice. Choose a row (0-4): Choose a column (0-4): Invalid choice. Choose a column (0-4): x - x x x 
+o o - o x 
+o o o - - 
+o - o o x 
+x o o x - 
+Choose a piece (x or o) or q to quit: Choose a row (0-4): Invalid choice. Choose a row (0-4): Choose a column (0-4): Invalid choice. You have created 4-in-a-row.
+x - x x x 
+o o - o x 
+o o o - - 
+o - o o x 
+x o o x - 
+Choose a piece (x or o) or q to quit: 

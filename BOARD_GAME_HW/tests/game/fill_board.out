@@ -1,0 +1,18 @@
+o x o o 
+- x x o 
+o o o x 
+o x o - 
+Choose a piece (x or o) or q to quit: Choose a row (0-3): Choose a column (0-3): Invalid choice. You have created 4-in-a-row.
+o x o o 
+- x x o 
+o o o x 
+o x o - 
+Choose a piece (x or o) or q to quit: Choose a row (0-3): Choose a column (0-3): o x o o 
+x x x o 
+o o o x 
+o x o - 
+Choose a piece (x or o) or q to quit: Choose a row (0-3): Choose a column (0-3): Congratulations, you have filled the board with no 4-in-a-rows!
+o x o o 
+x x x o 
+o o o x 
+o x o x 
