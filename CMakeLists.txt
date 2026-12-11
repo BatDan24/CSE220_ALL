@@ -1,9 +1,7 @@
 cmake_minimum_required(VERSION 3.10)
-project(hw0 LANGUAGES C CXX)
+project(CSE220_ALL LANGUAGES C CXX)
 
-set(CMAKE_C_STANDARD 11)
-set(CMAKE_CXX_STANDARD 14)
-include_directories(include)
-add_executable(${PROJECT_NAME} src/hw0.c)
-target_compile_options(${PROJECT_NAME} PUBLIC -Wall -Wextra -Wshadow -Wpedantic -Wdouble-promotion -Wformat=2 -Wundef -Werror)
-target_link_libraries(${PROJECT_NAME} PUBLIC m)
+# Each subfolder is also a standalone CMake project and can be built on its own:
+#   cd Recitation2 && cmake -B build . && cmake --build build
+add_subdirectory(HW0)
+add_subdirectory(Recitation2)

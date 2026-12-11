@@ -4,8 +4,8 @@
         {
             "type": "cppdbg",
             "request": "launch",
-            "name": "Run Main",
-            "program": "${workspaceRoot}/build/hw0",
+            "name": "Run HW0",
+            "program": "${workspaceRoot}/build/HW0/hw0",
             "cwd": "${workspaceFolder}",
             "preLaunchTask": "CMake: build"
         },
