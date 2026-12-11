@@ -20,6 +20,17 @@
             "MIMode": "gdb",
             "externalConsole": false,
             "preLaunchTask": "CMake: build"
+        },
+        {
+            "type": "cppdbg",
+            "request": "launch",
+            "name": "Debug BOARD_GAME_HW game",
+            "program": "${workspaceFolder}/BOARD_GAME_HW/build/hw1_game",
+            "args": ["5", "6", "xxx-o---x--x-oo--x-oo-x---x--x"],
+            "cwd": "${workspaceFolder}/BOARD_GAME_HW",
+            "MIMode": "gdb",
+            "externalConsole": false,
+            "preLaunchTask": "BOARD_GAME_HW: make build"
         }
     ]
 }
