@@ -7,3 +7,5 @@ count_chars
 count_chars_ndebug
 *.i
 *.s
+memleak1
+memleak2
