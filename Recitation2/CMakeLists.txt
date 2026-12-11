@@ -12,3 +12,8 @@ target_compile_options(debug2 PUBLIC -Wall -Wextra -g)
 
 add_executable(count_chars count_chars.c)
 target_compile_options(count_chars PUBLIC -Wall -Wextra -g)
+
+foreach(lab average pi greet)
+    add_executable(${lab} ${lab}.c)
+    target_compile_options(${lab} PUBLIC -Wall -Wextra -g)
+endforeach()

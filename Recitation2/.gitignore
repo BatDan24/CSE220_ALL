@@ -5,6 +5,9 @@ hello
 debug2
 count_chars
 count_chars_ndebug
+average
+pi
+greet
 *.i
 *.s
 memleak1
