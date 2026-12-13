@@ -1,0 +1,7 @@
+MARS 5.0.2  Copyright 2003-2013 Pete Sanderson and Kenneth Vollmar
+
+Enter n: 
+7
+count = 1
+sum = 7
+
