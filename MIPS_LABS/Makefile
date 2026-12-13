@@ -3,7 +3,7 @@
 #
 MARS := java -jar tools/MarsFall2020.jar
 
-.PHONY: all test mars help
+.PHONY: all test run mars help
 
 all: help
 
@@ -12,6 +12,9 @@ all: help
 test:
 	./tests/run_tests.sh src $(T)
 
+run:
+	$(MARS) --noGui src/$(T)
+
 mars:
 	$(MARS) &
 
@@ -19,4 +22,5 @@ help:
 	@echo "Targets:"
 	@echo "  make test             Run every test against src/"
 	@echo "  make test T=<name>    Run one test, e.g. make test T=collatz_6"
+	@echo "  make run T=<name>     Run a program in mars"
 	@echo "  make mars             Open the MARS GUI"
