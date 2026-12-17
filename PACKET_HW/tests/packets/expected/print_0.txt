@@ -1,0 +1,7 @@
+Array Number: 3
+Fragment Number: 0
+Length: 1
+Encrypted: 0
+Endianness: 0
+Last: 0
+Data: 12345678 
